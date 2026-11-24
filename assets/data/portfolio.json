@@ -1,0 +1,480 @@
+  {
+  "stats": [
+    {
+      "icon": "experience",
+      "labelEn": "Years Experience",
+      "labelAr": "سنين خبرة",
+      "valueEn": "3+",
+      "valueAr": "+3"
+    },
+    {
+      "icon": "apps",
+      "labelEn": "Published Apps",
+      "labelAr": "تطبيقات منشورة",
+      "valueEn": "7",
+      "valueAr": "7"
+    },
+    {
+      "icon": "devices",
+      "labelEn": "Web & Desktop",
+      "labelAr": "ويب وديسكتوب",
+      "valueEn": "Mobile",
+      "valueAr": "موبايل"
+    },
+    {
+      "icon": "rocket",
+      "labelEn": "From Idea to Release",
+      "labelAr": "من الفكرة للإصدار",
+      "valueEn": "End-to-End",
+      "valueAr": "متكامل"
+    }
+  ],
+  "projects": [
+    {
+      "id": "alfacare",
+      "isDesktop": false,
+      "isWeb": false,
+      "kind": "project",
+      "titleEn": "AlfaCare",
+      "titleAr": "الفا كير",
+      "typeEn": "Healthcare • White-label",
+      "typeAr": "رعاية صحية • White-label",
+      "platformEn": "Mobile • Web",
+      "platformAr": "موبايل • ويب",
+      "descriptionEn": "Multi-tenant hospital booking platform. One codebase launches a branded app for each hospital using Flutter flavors.",
+      "descriptionAr": "منصة حجز مستشفيات متعددة العملاء. كود واحد بيطلّع تطبيق بهوية كل مستشفى باستخدام Flutter flavors.",
+      "highlightsEn": [
+        "Complete appointment lifecycle: real-time availability, cancel/reschedule, refunds and invoices",
+        "Complex state transitions managed with Bloc",
+        "Interactive map for faster, more accurate address selection",
+        "Automated releases with GitHub Actions and OTA fixes through Shorebird"
+      ],
+      "highlightsAr": [
+        "دورة الحجز كاملة: مواعيد لحظية، إلغاء وتعديل، استرداد وفواتير",
+        "إدارة حالات معقدة باستخدام Bloc",
+        "خريطة تفاعلية لاختيار العنوان بسرعة ودقة",
+        "إصدارات مؤتمتة عبر GitHub Actions وتحديثات فورية عبر Shorebird"
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Bloc",
+        "Firebase"
+      ],
+      "images": [
+        "assets/images/alfacare_1.jpg",
+        "assets/images/alfacare_2.jpg",
+        "assets/images/alfacare_3.jpg"
+      ],
+      "framedScreens": true,
+      "gradient": [
+        "#EBD9F0",
+        "#CBA3C9"
+      ],
+      "onDark": false,
+      "stores": {
+        "play": "https://play.google.com/store/apps/details?id=com.sa.alfacare",
+        "appStore": "https://apps.apple.com/eg/app/alfa-care-%D8%A7%D9%84%D9%81%D8%A7-%D9%83%D9%8A%D8%B1/id6444812788"
+      },
+      "links": []
+    },
+    {
+      "id": "souq",
+     "isDesktop": false,
+      "isWeb": false,
+      "kind": "project",
+      "titleEn": "Souq Al Gomlah",
+      "titleAr": "سوق الجملة",
+      "typeEn": "E-commerce • Kuwait",
+      "typeAr": "تجارة إلكترونية • الكويت",
+      "platformEn": "Mobile",
+      "platformAr": "موبايل",
+      "descriptionEn": "E-commerce app for the Kuwaiti market with a rich catalog, advanced search, cart and order management.",
+      "descriptionAr": "تطبيق تجارة إلكترونية للسوق الكويتي بكتالوج غني وبحث متقدم وسلة وإدارة للطلبات.",
+      "highlightsEn": [
+        "Product catalog, advanced search, wishlist, cart and order management",
+        "Tiered discounts, promo codes and a loyalty points system",
+        "Companion printer app that automates order receipt printing"
+      ],
+      "highlightsAr": [
+        "كتالوج منتجات وبحث متقدم وقائمة أمنيات وسلة وإدارة طلبات",
+        "خصومات متدرجة وأكواد ترويجية ونظام نقاط ولاء",
+        "تطبيق طباعة مرافق لطباعة إيصالات الطلبات تلقائيًا"
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "REST API",
+        "Loyalty Points"
+      ],
+      "images": [
+        "assets/images/souq_1.jpg",
+        "assets/images/souq_2.jpg",
+        "assets/images/souq_3.jpg"
+      ],
+      "framedScreens": true,
+      "gradient": [
+        "#CFE6E1",
+        "#A8C9C3"
+      ],
+      "onDark": false,
+      "stores": {
+        "play": "https://play.google.com/store/apps/details?id=com.souqalgomlah.app",
+        "appStore": "https://apps.apple.com/eg/app/id6621180810"
+      },
+      "links": []
+    },
+    {
+      "id": "hope",
+      "isDesktop": false,
+      "isWeb": false,
+      "kind": "project",
+      "titleEn": "Hope Athletes",
+      "titleAr": "Hope Athletes",
+      "typeEn": "Sports • Vouchers & Rewards",
+      "typeAr": "رياضة • قسائم ومكافآت",
+      "platformEn": "Mobile",
+      "platformAr": "موبايل",
+      "descriptionEn": "Sports app for athletes with discount vouchers, a brands directory and a champion leaderboard.",
+      "descriptionAr": "تطبيق رياضي للاعبين فيه قسائم خصم ودليل للعلامات التجارية ولوحة أبطال.",
+      "highlightsEn": [
+        "Responsive UI built with custom widgets for smooth navigation",
+        "Secure in-app payments with Paymob",
+        "Vouchers, brands directory and champion board"
+      ],
+      "highlightsAr": [
+        "واجهة متجاوبة بودجتس مخصصة لتنقل سلس",
+        "مدفوعات آمنة داخل التطبيق عبر Paymob",
+        "قسائم ودليل علامات ولوحة أبطال"
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Paymob"
+      ],
+      "images": [
+        "assets/images/hope_1.jpg",
+        "assets/images/hope_2.jpg",
+        "assets/images/hope_3.jpg"
+      ],
+      "framedScreens": true,
+      "gradient": [
+        "#8E5A9B",
+        "#5B3A6E"
+      ],
+      "onDark": true,
+      "stores": {
+        "play": "https://play.google.com/store/apps/details?id=com.card.hope",
+        "appStore": "https://apps.apple.com/eg/app/hope-athletes/id6476447031"
+      },
+      "links": []
+    },
+    {
+      "id": "smartfarmer",
+      "isDesktop": false,
+      "isWeb": false,
+      "kind": "project",
+      "titleEn": "Smart Farmer",
+      "titleAr": "المزارع الذكي",
+      "typeEn": "Agriculture • Mobile",
+      "typeAr": "زراعة • موبايل",
+      "platformEn": "Mobile",
+      "platformAr": "موبايل",
+      "descriptionEn": "Smart farming assistant with an AI chat advisor and real-time, location-based weather.",
+      "descriptionAr": "مساعد زراعي ذكي فيه مستشار بالذكاء الاصطناعي وطقس لحظي حسب الموقع.",
+      "highlightsEn": [
+        "Gemini AI powers the in-app farming assistant",
+        "Real-time, location-based weather through the OpenWeather API",
+        "Crop guidance and plant disease information"
+      ],
+      "highlightsAr": [
+        "Gemini AI بيشغّل المساعد الزراعي داخل التطبيق",
+        "طقس لحظي حسب الموقع عبر OpenWeather API",
+        "إرشادات للمحاصيل ومعلومات عن أمراض النباتات"
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Gemini AI",
+        "OpenWeather"
+      ],
+      "images": [
+        "assets/images/smartfarmer_1.jpg",
+        "assets/images/smartfarmer_2.jpg",
+        "assets/images/smartfarmer_3.jpg"
+      ],
+      "framedScreens": true,
+      "gradient": [
+        "#6DB89C",
+        "#3A8268"
+      ],
+      "onDark": true,
+      "stores": {
+        "play": "https://play.google.com/store/apps/details?id=com.fifthgeneration"
+      },
+      "links": []
+    },
+    {
+      "id": "inscenco",
+      "isDesktop": false,
+      "isWeb": false,
+      "kind": "project",
+      "titleEn": "Inscenco",
+      "titleAr": "Inscenco",
+      "typeEn": "Business • Client Portal",
+      "typeAr": "أعمال • بوابة العملاء",
+      "platformEn": "Mobile",
+      "platformAr": "موبايل",
+      "descriptionEn": "Client-facing portal for the ECMPP ecosystem to create and track projects and chat with staff in real time.",
+      "descriptionAr": "بوابة للعملاء ضمن منظومة ECMPP لإنشاء المشاريع ومتابعتها والتواصل اللحظي مع الفريق.",
+      "highlightsEn": [
+        "Clients create and track engineering projects directly",
+        "Real-time communication with internal staff",
+        "Published on Google Play and App Store"
+      ],
+      "highlightsAr": [
+        "العملاء بينشئوا المشاريع ويتابعوها مباشرة",
+        "تواصل لحظي مع فريق العمل الداخلي",
+        "منشور على Google Play وApp Store"
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Pusher"
+      ],
+      "images": [
+        "assets/images/inscenco_1.jpg",
+        "assets/images/inscenco_2.jpg",
+        "assets/images/inscenco_3.jpg"
+      ],
+      "framedScreens": false,
+      "gradient": [
+        "#E1E0F7",
+        "#B9B7EC"
+      ],
+      "onDark": false,
+      "stores": {
+        "play": "https://play.google.com/store/apps/details?id=com.ecmpp.zone.app",
+        "appStore": "https://apps.apple.com/us/app/inscenco/id6446050733"
+      },
+      "links": []
+    },
+     {
+      "id": "ecmpp",
+      "isDesktop": true,
+      "isWeb": false,
+      "kind": "project",
+      "titleEn": "EOM",
+      "titleAr": "EOM",
+      "typeEn": "Enterprise • Mobile & Desktop",
+      "typeAr": "مؤسسي • موبايل وديسكتوب",
+      "platformEn": "Mobile • Desktop",
+      "platformAr": "موبايل • ديسكتوب",
+      "descriptionEn": "Engineering office management ecosystem: a desktop app, its mobile counterpart (EOM) and a client portal.",
+      "descriptionAr": "منظومة لإدارة المكاتب الهندسية: تطبيق ديسكتوب ونسخته على الموبايل (EOM) وبوابة للعملاء.",
+      "highlightsEn": [
+        "Role-based workflows for 4 user roles across 5 engineering departments",
+        "Task assignment, scheduling and hierarchical review and approval flows",
+        "Real-time notifications with Pusher across mobile and desktop",
+        "Released on Google Play, App Store and Microsoft Store"
+      ],
+      "highlightsAr": [
+        "مسارات عمل حسب الصلاحيات لـ 4 أدوار و5 أقسام هندسية",
+        "إسناد المهام والجدولة ومراجعات واعتمادات هرمية",
+        "إشعارات لحظية بـ Pusher بين الموبايل والديسكتوب",
+        "منشور على Google Play وApp Store وMicrosoft Store"
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Pusher",
+        "REST API"
+      ],
+      "images": [
+        "assets/images/desktop_eom.png",
+        "assets/images/mobile-eom.jpg"
+      ],
+      "framedScreens": true,
+      "gradient": [
+        "#ECEAEF",
+        "#C4C1CB"
+      ],
+      "onDark": false,
+      "stores": {
+        "microsoft": "https://apps.microsoft.com/detail/9p671zndg1zx?ocid=pdpshare&hl=en-US&gl=US"
+      },
+      "links": []
+    }
+    ,
+     {
+      "id": "White Label",
+      "isDesktop": true,
+      "isWeb": true,
+      "kind": "project",
+      "titleEn": "White Label",
+      "titleAr": "White Label",
+      "typeEn": "Multi-Tenant • Mobile & Web",
+      "typeAr": "White Label • موبايل وويب",
+      "platformEn": "Mobile • Web",
+      "platformAr": "موبايل • ويب",
+      "descriptionEn": "Engineering office management ecosystem: a desktop app, its mobile counterpart (EOM) and a client portal.",
+      "descriptionAr": "منظومة لإدارة المكاتب الهندسية: تطبيق ديسكتوب ونسخته على الموبايل (EOM) وبوابة للعملاء.",
+      "highlightsEn": [
+        "Role-based workflows for 4 user roles across 5 engineering departments",
+        "Task assignment, scheduling and hierarchical review and approval flows",
+        "Real-time notifications with Pusher across mobile and desktop",
+        "Released on Google Play, App Store and Microsoft Store"
+      ],
+      "highlightsAr": [
+        "مسارات عمل حسب الصلاحيات لـ 4 أدوار و5 أقسام هندسية",
+        "إسناد المهام والجدولة ومراجعات واعتمادات هرمية",
+        "إشعارات لحظية بـ Pusher بين الموبايل والديسكتوب",
+        "منشور على Google Play وApp Store وMicrosoft Store"
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Pusher",
+        "REST API"
+      ],
+      "images": [
+        "assets/images/white-web.png"
+      ],
+      "framedScreens": true,
+      "gradient": [
+        "#ECEAEF",
+        "#C4C1CB"
+      ],
+      "onDark": false,
+      "stores": {
+        "microsoft": "https://apps.microsoft.com/detail/9p671zndg1zx?ocid=pdpshare&hl=en-US&gl=US"
+      },
+      "links": []
+    }
+   
+
+  ],
+  "skillGroups": [
+    {
+      "icon": "code",
+      "titleEn": "Core",
+      "titleAr": "الأساسيات",
+      "items": [
+        "Flutter (Android, iOS, Web & Desktop)",
+        "Dart",
+        "Bloc / Cubit",
+        "MVVM",
+        "Clean Architecture"
+      ]
+    },
+    {
+      "icon": "cloud",
+      "titleEn": "Backend & APIs",
+      "titleAr": "الباك إند والـ APIs",
+      "items": [
+        "RESTful APIs",
+        "Firebase",
+        "Dio",
+        "JSON Serialization"
+      ]
+    },
+    {
+      "icon": "layers",
+      "titleEn": "CI/CD & Release",
+      "titleAr": "CI/CD والإصدارات",
+      "items": [
+        "GitHub Actions",
+        "Shorebird (OTA)",
+        "Fastlane",
+        "App Store & Google Play"
+      ]
+    },
+    {
+      "icon": "plug",
+      "titleEn": "Integrations",
+      "titleAr": "التكاملات",
+      "items": [
+        "Firebase Cloud Messaging",
+        "Pusher",
+        "PostHog",
+        "Paymob",
+        "Gemini AI",
+        "OpenWeather"
+      ]
+    },
+    {
+      "icon": "gear",
+      "titleEn": "Tools & Practices",
+      "titleAr": "الأدوات والممارسات",
+      "items": [
+        "Git & GitHub",
+        "Smoke Testing",
+        "Debugging",
+        "Agile / Scrum"
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "company": "AlfaCare",
+      "icon": "health",
+      "color": "#CBA3C9",
+      "roleEn": "Flutter Developer",
+      "roleAr": "مطورة Flutter",
+      "locationEn": "Remote — Saudi Arabia",
+      "locationAr": "عن بُعد — السعودية",
+      "periodEn": "Jul 2025 – Present",
+      "periodAr": "يوليو 2025 – الآن",
+      "pointsEn": [
+        "Multi-tenant architecture with Flutter flavors",
+        "CI/CD with GitHub Actions and OTA updates via Shorebird",
+        "Crash reporting and analytics with PostHog"
+      ],
+      "pointsAr": [
+        "معمارية multi-tenant بـ Flutter flavors",
+        "CI/CD بـ GitHub Actions وتحديثات OTA عبر Shorebird",
+        "تتبع الأعطال والتحليلات بـ PostHog"
+      ]
+    },
+    {
+      "company": "ECMPP “UGETIC”",
+      "icon": "building",
+      "color": "#A8C9C3",
+      "roleEn": "Flutter Developer",
+      "roleAr": "مطورة Flutter",
+      "locationEn": "Onsite — Cairo, Egypt",
+      "locationAr": "من المقر — القاهرة",
+      "periodEn": "Sep 2024 – Jul 2025",
+      "periodAr": "سبتمبر 2024 – يوليو 2025",
+      "pointsEn": [
+        "Role-based project management across mobile and desktop",
+        "Real-time sync with Pusher and API contracts with 2 backend developers",
+        "Managed releases on Google Play and the App Store"
+      ],
+      "pointsAr": [
+        "إدارة مشاريع حسب الصلاحيات على الموبايل والديسكتوب",
+        "مزامنة لحظية بـ Pusher وتحديد API contracts مع مطورَين باك إند",
+        "إدارة الإصدارات على Google Play وApp Store"
+      ]
+    },
+    {
+      "company": "Terzoo",
+      "icon": "cart",
+      "color": "#A47BA7",
+      "roleEn": "Flutter Developer",
+      "roleAr": "مطورة Flutter",
+      "locationEn": "Remote — Egypt",
+      "locationAr": "عن بُعد — مصر",
+      "periodEn": "Nov 2023 – Aug 2024",
+      "periodAr": "نوفمبر 2023 – أغسطس 2024",
+      "pointsEn": [
+        "Built two mobile apps end-to-end, from architecture to deployment",
+        "Clean Architecture with Cubit and RESTful API integration"
+      ],
+      "pointsAr": [
+        "بنيت تطبيقين موبايل من الصفر للنشر",
+        "Clean Architecture مع Cubit وربط RESTful APIs"
+      ]
+    }
+  ]
+}
