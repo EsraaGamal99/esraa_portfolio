@@ -47,5 +47,9 @@
   "projectNotFound": "Project not found",
   "retry": "Retry",
   "loadError": "Something went wrong while loading the portfolio.",
-  "ecmppMockCaption": "Desktop app preview"
+  "ecmppMockCaption": "Desktop app preview",
+  "navAbout": "About",
+  "aboutTitle": "About Me",
+  "aboutText": "Flutter Developer with 3+ years of experience building and maintaining production applications in healthcare, e-commerce, sports, and enterprise domains. I focus on writing clean, maintainable code and creating seamless experiences with scalable architecture and efficient state management.",
+  "aboutQuote": "I don’t just write code, I build solutions that make a real impact."
 }

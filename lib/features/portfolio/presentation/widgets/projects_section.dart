@@ -22,7 +22,7 @@ class ProjectsSection extends StatelessWidget {
     context.lang;
     return ContentWrapper(
       child: Padding(
-        padding: const EdgeInsets.only(top: 56, bottom: 28),
+        padding: const EdgeInsets.only(top: 32, bottom: 28),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [

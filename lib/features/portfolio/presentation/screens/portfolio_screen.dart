@@ -15,6 +15,7 @@ import '../widgets/hero_section.dart';
 import '../widgets/portfolio_section.dart';
 import '../widgets/projects_section.dart';
 import '../widgets/tech_section.dart';
+import '../widgets/about_section.dart';
 
 class PortfolioScreen extends StatefulWidget {
   const PortfolioScreen({super.key});
@@ -86,38 +87,28 @@ class _PortfolioScreenState extends State<PortfolioScreen> {
             key: _keys[PortfolioSection.home],
             child: HeroSection(stats: p.stats, onNavigate: _scrollTo),
           ),
-          // light sheet with rounded top overlapping the dark hero
-          Container(
-            color: AppColor.heroDark,
-            child: Container(
-              decoration: const BoxDecoration(
-                color: AppColor.lightGray,
-                borderRadius: BorderRadius.vertical(top: Radius.circular(38)),
-              ),
-              child: Column(
-                children: [
-                  KeyedSubtree(
-                    key: _keys[PortfolioSection.projects],
-                    child: ProjectsSection(projects: p.projects),
-                  ),
-                  const SizedBox(height: 8),
-                  KeyedSubtree(
-                    key: _keys[PortfolioSection.skills],
-                    child: TechSection(groups: p.skillGroups),
-                  ),
-                  const SizedBox(height: 24),
-                  KeyedSubtree(
-                    key: _keys[PortfolioSection.experience],
-                    child: ExperienceSection(experiences: p.experiences),
-                  ),
-                  const SizedBox(height: 24),
-                  KeyedSubtree(
-                    key: _keys[PortfolioSection.contact],
-                    child: const ContactSection(),
-                  ),
-                ],
-              ),
-            ),
+          KeyedSubtree(
+            key: _keys[PortfolioSection.about],
+            child: const AboutSection(),
+          ),
+          KeyedSubtree(
+            key: _keys[PortfolioSection.projects],
+            child: ProjectsSection(projects: p.projects),
+          ),
+          const SizedBox(height: 8),
+          KeyedSubtree(
+            key: _keys[PortfolioSection.skills],
+            child: TechSection(groups: p.skillGroups),
+          ),
+          const SizedBox(height: 24),
+          KeyedSubtree(
+            key: _keys[PortfolioSection.experience],
+            child: ExperienceSection(experiences: p.experiences),
+          ),
+          const SizedBox(height: 24),
+          KeyedSubtree(
+            key: _keys[PortfolioSection.contact],
+            child: const ContactSection(),
           ),
           Container(
             height: 24,

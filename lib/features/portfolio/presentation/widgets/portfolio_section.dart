@@ -1,1 +1,1 @@
-enum PortfolioSection { home, projects, skills, experience, contact }
+enum PortfolioSection { home, about, projects, skills, experience, contact }
