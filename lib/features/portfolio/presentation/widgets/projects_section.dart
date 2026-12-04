@@ -105,7 +105,7 @@ class ProjectsSection extends StatelessWidget {
     if (Responsive.isDesktop(context) && projects.length > 3) {
       final first = projects.take(3).toList();
       final rest = projects.skip(3).toList();
-      final last = projects.skip(6).toList();
+      final last = projects.skip(5).toList();
 
       return Column(
         children: [
@@ -129,7 +129,7 @@ class ProjectsSection extends StatelessWidget {
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                for (var i = 0; i < rest.length - 1; i++) ...[
+                for (var i = 0; i < rest.length - 2; i++) ...[
                   if (i > 0) const SizedBox(width: gap),
                   Expanded(child: ProjectCard(project: rest[i], height: 520)),
                 ],
@@ -137,19 +137,18 @@ class ProjectsSection extends StatelessWidget {
             ),
           ),
           const SizedBox(height: gap),
-          // SizedBox(
-          //   height: 520,
-          //   width: 500,
-          //   child: Row(
-          //     crossAxisAlignment: CrossAxisAlignment.stretch,
-          //     children: [
-          //       for (var i = 0; i < last.length; i++) ...[
-          //         if (i > 0) const SizedBox(width: gap),
-          //         Expanded(child: ProjectCard(project: last[i], height: 520)),
-          //       ],
-          //     ],
-          //   ),
-          // ),
+          SizedBox(
+            height: 520,
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (var i = 0; i < last.length; i++) ...[
+                  if (i > 0) const SizedBox(width: gap),
+                  Expanded(child: ProjectCard(project: last[i], height: 520)),
+                ],
+              ],
+            ),
+          ),
         ],
       );
     }

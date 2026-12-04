@@ -38,7 +38,8 @@ class ProjectCard extends StatelessWidget {
 
   void _open(BuildContext context) {
     if (project.isMore) return;
-    context.pushNamed(Routes.projectDetailsScreen, arguments: {'project': project});
+    context.pushNamed(Routes.projectDetailsScreen,
+        arguments: {'project': project});
   }
 
   @override
@@ -82,7 +83,8 @@ class ProjectCard extends StatelessWidget {
                     color: Colors.white,
                     borderRadius: BorderRadius.circular(12),
                   ),
-                  child: Icon(_icon(project.id), color: AppColor.mauvePurple, size: 24),
+                  child: Icon(_icon(project.id),
+                      color: AppColor.mauvePurple, size: 24),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
@@ -93,7 +95,8 @@ class ProjectCard extends StatelessWidget {
                         project.title(lang),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTheme.body(size: 17, color: fg, weight: FontWeight.w600),
+                        style: AppTheme.body(
+                            size: 17, color: fg, weight: FontWeight.w600),
                       ),
                       Text(
                         project.type(lang),
@@ -107,15 +110,15 @@ class ProjectCard extends StatelessWidget {
                 if (project.platform(lang).isNotEmpty)
                   Text(
                     project.platform(lang),
-                    style: AppTheme.body(size: 11, color: sub, weight: FontWeight.w500),
+                    style: AppTheme.body(
+                        size: 11, color: sub, weight: FontWeight.w500),
                   ),
               ],
             ),
             const SizedBox(height: 14),
             Expanded(
-              child: project.isMore
-                  ? SizedBox()
-                  : ProjectMedia(project: project),
+              child:
+                  project.isMore ? SizedBox() : ProjectMedia(project: project),
             ),
             const SizedBox(height: 14),
             Text(
@@ -147,7 +150,9 @@ class ProjectCard extends StatelessWidget {
                       shape: BoxShape.circle,
                     ),
                     child: Icon(
-                      context.isArabic ? Icons.arrow_back_rounded : Icons.arrow_forward_rounded,
+                      context.isArabic
+                          ? Icons.arrow_back_rounded
+                          : Icons.arrow_forward_rounded,
                       size: 20,
                       color: AppColor.deepPurple,
                     ),
@@ -184,7 +189,8 @@ class _MoreLinks extends StatelessWidget {
               borderRadius: BorderRadius.circular(14),
               onTap: () => UrlHelper.open(link.url),
               child: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
                 decoration: BoxDecoration(
                   color: AppColor.softBlush,
                   borderRadius: BorderRadius.circular(14),
@@ -193,7 +199,8 @@ class _MoreLinks extends StatelessWidget {
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    FaIcon(_icon(link.label), size: 16, color: AppColor.mauvePurple),
+                    FaIcon(_icon(link.label),
+                        size: 16, color: AppColor.mauvePurple),
                     const SizedBox(width: 8),
                     Text(
                       link.label,

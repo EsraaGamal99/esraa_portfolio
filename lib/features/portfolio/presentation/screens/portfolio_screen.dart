@@ -91,7 +91,7 @@ class _PortfolioScreenState extends State<PortfolioScreen> {
             color: AppColor.heroDark,
             child: Container(
               decoration: const BoxDecoration(
-                color: AppColor.softBlush,
+                color: AppColor.lightGray,
                 borderRadius: BorderRadius.vertical(top: Radius.circular(38)),
               ),
               child: Column(
@@ -118,6 +118,10 @@ class _PortfolioScreenState extends State<PortfolioScreen> {
                 ],
               ),
             ),
+          ),
+          Container(
+            height: 24,
+            color: AppColor.lightGray,
           ),
           FooterSection(onBackToTop: () => _scrollTo(PortfolioSection.home)),
         ],
