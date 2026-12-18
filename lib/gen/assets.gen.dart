@@ -79,9 +79,9 @@ class $AssetsImagesGen {
   AssetGenImage get inscenco3 =>
       const AssetGenImage('assets/images/inscenco_3.jpg');
 
-  /// File path: assets/images/mobile-eom.jpg
+  /// File path: assets/images/mobile-eom.jpeg
   AssetGenImage get mobileEom =>
-      const AssetGenImage('assets/images/mobile-eom.jpg');
+      const AssetGenImage('assets/images/mobile-eom.jpeg');
 
   /// File path: assets/images/smartfarmer_1.jpg
   AssetGenImage get smartfarmer1 =>

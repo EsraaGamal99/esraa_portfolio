@@ -18,6 +18,7 @@ class PortfolioNavBar extends StatelessWidget {
 
   List<(PortfolioSection, String)> get _links => [
         (PortfolioSection.home, LocaleKeys.navHome.tr()),
+        (PortfolioSection.about, LocaleKeys.navAbout.tr()),
         (PortfolioSection.projects, LocaleKeys.navProjects.tr()),
         (PortfolioSection.skills, LocaleKeys.navSkills.tr()),
         (PortfolioSection.experience, LocaleKeys.navExperience.tr()),
@@ -44,7 +45,8 @@ class PortfolioNavBar extends StatelessWidget {
                   onTap: () => onNavigate(link.$1),
                   child: Text(
                     link.$2,
-                    style: AppTheme.body(size: 14, color: Colors.white.withOpacity(.9)),
+                    style: AppTheme.body(
+                        size: 14, color: Colors.white.withOpacity(.9)),
                   ),
                 ),
               ),
@@ -53,7 +55,8 @@ class PortfolioNavBar extends StatelessWidget {
             onPressed: () => context.read<LocaleCubit>().toggleLocale(context),
             child: Text(
               LocaleKeys.langToggle.tr(),
-              style: AppTheme.body(size: 13, color: AppColor.sageMint, weight: FontWeight.w500),
+              style: AppTheme.body(
+                  size: 13, color: AppColor.sageMint, weight: FontWeight.w500),
             ),
           ),
           if (!mobile) ...[
@@ -132,7 +135,8 @@ class _Logo extends StatelessWidget {
               ),
               Text(
                 LocaleKeys.flutterDeveloper.tr(),
-                style: AppTheme.body(size: 12, color: Colors.white.withOpacity(.7)),
+                style: AppTheme.body(
+                    size: 12, color: Colors.white.withOpacity(.7)),
               ),
             ],
           ),

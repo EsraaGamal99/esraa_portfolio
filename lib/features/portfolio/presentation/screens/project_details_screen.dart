@@ -101,7 +101,7 @@ class ProjectDetailsScreen extends StatelessWidget {
            width: c.maxWidth.clamp(0.0, 520.0).toDouble(),
             desktopImage: project.images[0]
                 ,
-            mobileImage: project.images[0]
+            mobileImage: project.isWeb?null:project.images[1]
                 ,
           ));
         }

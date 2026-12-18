@@ -52,5 +52,9 @@ abstract class  LocaleKeys {
   static const retry = 'retry';
   static const loadError = 'loadError';
   static const ecmppMockCaption = 'ecmppMockCaption';
+  static const navAbout = 'navAbout';
+  static const aboutTitle = 'aboutTitle';
+  static const aboutText = 'aboutText';
+  static const aboutQuote = 'aboutQuote';
 
 }

@@ -6,13 +6,15 @@ class Responsive {
   static const double tabletMax = 1100;
   static const double contentMaxWidth = 1240;
 
-  static bool isMobile(BuildContext c) => MediaQuery.sizeOf(c).width < mobileMax;
+  static bool isMobile(BuildContext c) =>
+      MediaQuery.sizeOf(c).width < mobileMax;
   static bool isTablet(BuildContext c) {
     final w = MediaQuery.sizeOf(c).width;
     return w >= mobileMax && w < tabletMax;
   }
 
-  static bool isDesktop(BuildContext c) => MediaQuery.sizeOf(c).width >= tabletMax;
+  static bool isDesktop(BuildContext c) =>
+      MediaQuery.sizeOf(c).width >= tabletMax;
 
   static T value<T>(
     BuildContext c, {

@@ -292,7 +292,7 @@
       ],
       "images": [
         "assets/images/desktop_eom.png",
-        "assets/images/mobile-eom.jpg"
+        "assets/images/mobile-eom.jpeg"
       ],
       "framedScreens": true,
       "gradient": [
@@ -343,7 +343,7 @@
       "framedScreens": true,
       "gradient": [
         "#ECEAEF",
-        "#C4C1CB"
+        "#1479FF"
       ],
       "onDark": false,
       "stores": {

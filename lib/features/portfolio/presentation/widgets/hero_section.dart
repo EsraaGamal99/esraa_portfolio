@@ -68,8 +68,11 @@ class HeroSection extends StatelessWidget {
           ),
           Column(
             children: [
-              ContentWrapper(child: PortfolioNavBar(onNavigate: onNavigate)),
               ContentWrapper(
+                  padding: EdgeInsets.symmetric(horizontal: 20),
+                  child: PortfolioNavBar(onNavigate: onNavigate)),
+              ContentWrapper(
+                padding: EdgeInsets.symmetric(horizontal: 20),
                 child: wide ? _wideLayout(context) : _narrowLayout(context),
               ),
             ],
@@ -105,13 +108,16 @@ class HeroSection extends StatelessWidget {
         const SizedBox(height: 12),
         _textBlock(context),
         const SizedBox(height: 28),
-        Center(child: _PhotoArch(height: Responsive.isMobile(context) ? 400 : 480)),
+        Center(
+            child:
+                _PhotoArch(height: Responsive.isMobile(context) ? 400 : 480)),
       ],
     );
   }
 
   Widget _textBlock(BuildContext context) {
-    final nameSize = Responsive.value(context, mobile: 52.0, tablet: 68.0, desktop: 78.0);
+    final nameSize =
+        Responsive.value(context, mobile: 52.0, tablet: 68.0, desktop: 78.0);
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -135,20 +141,23 @@ class HeroSection extends StatelessWidget {
         const SizedBox(height: 22),
         Text(
           LocaleKeys.hiIm.tr(),
-          style: AppTheme.heading(size: 44, color: AppColor.lightGray, weight: FontWeight.w500),
+          style: AppTheme.heading(
+              size: 44, color: AppColor.lightGray, weight: FontWeight.w500),
         ),
         FittedBox(
           fit: BoxFit.scaleDown,
           alignment: AlignmentDirectional.centerStart,
           child: GradientText(
             LocaleKeys.name.tr(),
-            style: AppTheme.heading(size: nameSize, weight: FontWeight.w700, height: 1.1),
+            style: AppTheme.heading(
+                size: nameSize, weight: FontWeight.w700, height: 1.1),
           ),
         ),
         const SizedBox(height: 18),
         Text.rich(
           TextSpan(
-            style: AppTheme.body(size: 17, color: Colors.white.withOpacity(.88), height: 1.6),
+            style: AppTheme.body(
+                size: 17, color: Colors.white.withOpacity(.88), height: 1.6),
             children: [
               TextSpan(text: LocaleKeys.heroIntroPre.tr()),
               _accent(LocaleKeys.heroMobile.tr(), AppColor.softLavender),
@@ -209,8 +218,10 @@ class _PhotoArch extends StatelessWidget {
                 height: height * 0.93,
                 decoration: BoxDecoration(
                   color: AppColor.mauvePurple.withOpacity(.10),
-                  border: Border.all(color: AppColor.softLavender.withOpacity(.35)),
-                  borderRadius: BorderRadius.vertical(top: Radius.circular(archWidth / 2)),
+                  border:
+                      Border.all(color: AppColor.softLavender.withOpacity(.35)),
+                  borderRadius: BorderRadius.vertical(
+                      top: Radius.circular(archWidth / 2)),
                 ),
               ),
               Assets.images.esraaCutout.image(

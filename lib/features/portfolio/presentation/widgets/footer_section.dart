@@ -23,7 +23,8 @@ class FooterSection extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         Text('${LocaleKeys.builtWith.tr()} ', style: style),
-        const Icon(Icons.favorite_rounded, size: 14, color: AppColor.softLavender),
+        const Icon(Icons.favorite_rounded,
+            size: 14, color: AppColor.softLavender),
         const SizedBox(width: 6),
         const Icon(Icons.flutter_dash, size: 18, color: AppColor.sageMint),
         const SizedBox(width: 4),
@@ -40,12 +41,13 @@ class FooterSection extends StatelessWidget {
           shape: BoxShape.circle,
           color: Colors.white.withOpacity(.1),
         ),
-        child: const Icon(Icons.arrow_upward_rounded, size: 18, color: Colors.white),
+        child: const Icon(Icons.arrow_upward_rounded,
+            size: 18, color: Colors.white),
       ),
     );
 
     return Container(
-      margin: const EdgeInsets.only(top: 24),
+      //margin: const EdgeInsets.only(top: 24),
       color: AppColor.heroDark,
       padding: const EdgeInsets.symmetric(vertical: 18),
       child: ContentWrapper(

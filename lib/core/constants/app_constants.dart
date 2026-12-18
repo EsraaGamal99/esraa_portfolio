@@ -6,7 +6,7 @@ class AppConstants {
   static const String localeKey = 'app_locale';
 
   // Contact & social links
-  static const String email = 'esraa66m@gmail.com';
+  static const String email = 'esraa.gamal.career@gmail.com';
   static const String linkedIn = 'https://www.linkedin.com/in/esraagamal99/';
   static const String gitHub = 'https://github.com/EsraaGamal99';
 
