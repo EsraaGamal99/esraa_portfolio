@@ -58,7 +58,7 @@ class DesktopMock extends StatelessWidget {
             ),
           ),
           // mobile counterpart
-          PositionedDirectional(
+          (mobileImage !=null)? PositionedDirectional(
             end: 0,
             bottom: 0,
             child: Container(
@@ -74,7 +74,7 @@ class DesktopMock extends StatelessWidget {
                 child: Image.asset(mobileImage??''),
               ),
             ),
-          ),
+          ):SizedBox.shrink(),
         ],
       ),
     );
