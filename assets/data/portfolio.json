@@ -301,7 +301,9 @@
       ],
       "onDark": false,
       "stores": {
-        "microsoft": "https://apps.microsoft.com/detail/9p671zndg1zx?ocid=pdpshare&hl=en-US&gl=US"
+        "microsoft": "https://apps.microsoft.com/detail/9p671zndg1zx?ocid=pdpshare&hl=en-US&gl=US",
+        "play": "https://play.google.com/store/apps/details?id=com.ecmpp.com.office.management",
+        "appStore": "https://apps.apple.com/app/id6741476034"
       },
       "links": []
     }
