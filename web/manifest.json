@@ -1,11 +1,11 @@
 {
-    "name": "esraa_portfolio",
-    "short_name": "esraa_portfolio",
+    "name": "Esraa Gamal | Flutter Developer",
+    "short_name": "Esraa Gamal",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#A47BA7",
     "theme_color": "#A47BA7",
-    "description": "A new Flutter project.",
+    "description": "Esraa Gamal — Flutter Developer portfolio.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
