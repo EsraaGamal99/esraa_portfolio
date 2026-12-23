@@ -349,7 +349,7 @@
       ],
       "onDark": false,
       "stores": {
-        "microsoft": "https://apps.microsoft.com/detail/9p671zndg1zx?ocid=pdpshare&hl=en-US&gl=US"
+        "web": "https://white-label-local.pages.dev"
       },
       "links": []
     }

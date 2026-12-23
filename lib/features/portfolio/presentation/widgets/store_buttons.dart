@@ -15,7 +15,7 @@ class StoreButtons extends StatelessWidget {
     this.style = AppButtonStyle.filled,
   });
 
-  static const _order = ['play', 'appStore', 'microsoft'];
+  static const _order = ['play', 'appStore', 'microsoft', 'web'];
 
   String _label(String key) {
     switch (key) {
@@ -23,6 +23,8 @@ class StoreButtons extends StatelessWidget {
         return LocaleKeys.storePlay.tr();
       case 'appStore':
         return LocaleKeys.storeApple.tr();
+      case 'web':
+        return LocaleKeys.storeWeb.tr();
       default:
         return LocaleKeys.storeMicrosoft.tr();
     }
@@ -34,6 +36,8 @@ class StoreButtons extends StatelessWidget {
         return FontAwesomeIcons.googlePlay;
       case 'appStore':
         return FontAwesomeIcons.appStoreIos;
+      case 'web':
+        return FontAwesomeIcons.webflow;
       default:
         return FontAwesomeIcons.microsoft;
     }

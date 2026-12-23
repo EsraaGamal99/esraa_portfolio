@@ -2,7 +2,7 @@
 
 // ignore_for_file: constant_identifier_names
 
-abstract class  LocaleKeys {
+abstract class LocaleKeys {
   static const appName = 'appName';
   static const navHome = 'navHome';
   static const navProjects = 'navProjects';
@@ -47,6 +47,7 @@ abstract class  LocaleKeys {
   static const availableOn = 'availableOn';
   static const storePlay = 'storePlay';
   static const storeApple = 'storeApple';
+  static const storeWeb = 'Web';
   static const storeMicrosoft = 'storeMicrosoft';
   static const projectNotFound = 'projectNotFound';
   static const retry = 'retry';
@@ -56,5 +57,4 @@ abstract class  LocaleKeys {
   static const aboutTitle = 'aboutTitle';
   static const aboutText = 'aboutText';
   static const aboutQuote = 'aboutQuote';
-
 }
