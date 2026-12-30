@@ -29,6 +29,13 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
+  <!-- Hero screenshots: start downloading before Flutter boots. Flutter loads
+       assets with fetch(), so "as" must be "fetch" for the preload to be reused.
+       Keep in sync with hero_section.dart. -->
+  <link rel="preload" as="fetch" crossorigin="anonymous" href="assets/assets/images/alfacare_1.jpg">
+  <link rel="preload" as="fetch" crossorigin="anonymous" href="assets/assets/images/souq_1.jpg">
+  <link rel="preload" as="fetch" crossorigin="anonymous" href="assets/assets/images/hope_1.jpg">
+
   <!-- Start downloading the app and the CanvasKit engine right away. -->
   <link rel="preload" href="main.dart.js" as="script">
   <link rel="preconnect" href="https://www.gstatic.com" crossorigin>

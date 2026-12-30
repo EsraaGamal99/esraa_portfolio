@@ -56,10 +56,12 @@
         "إصدارات مؤتمتة عبر GitHub Actions وتحديثات فورية عبر Shorebird"
       ],
       "tags": [
-        "Flutter",
-        "Dart",
+        "Flutter Flavors",
         "Bloc",
-        "Firebase"
+        "GitHub Actions",
+        "Shorebird OTA",
+        "Firebase",
+        "PostHog"
       ],
       "images": [
         "assets/images/alfacare_1.jpg",
@@ -102,10 +104,11 @@
         "تطبيق طباعة مرافق لطباعة إيصالات الطلبات تلقائيًا"
       ],
       "tags": [
-        "Flutter",
-        "Dart",
         "REST API",
-        "Loyalty Points"
+        "Advanced Search",
+        "Promo Codes",
+        "Loyalty Points",
+        "Receipt Printing"
       ],
       "images": [
         "assets/images/souq_1.jpg",
@@ -148,9 +151,10 @@
         "قسائم ودليل علامات ولوحة أبطال"
       ],
       "tags": [
-        "Flutter",
-        "Dart",
-        "Paymob"
+        "Paymob",
+        "In-App Payments",
+        "Responsive UI",
+        "Custom Widgets"
       ],
       "images": [
         "assets/images/hope_1.jpg",
@@ -193,10 +197,10 @@
         "إرشادات للمحاصيل ومعلومات عن أمراض النباتات"
       ],
       "tags": [
-        "Flutter",
-        "Dart",
         "Gemini AI",
-        "OpenWeather"
+        "AI Chat",
+        "OpenWeather",
+        "Location-Based"
       ],
       "images": [
         "assets/images/smartfarmer_1.jpg",
@@ -238,9 +242,9 @@
         "منشور على Google Play وApp Store"
       ],
       "tags": [
-        "Flutter",
-        "Dart",
-        "Pusher"
+        "Pusher",
+        "Real-Time Chat",
+        "Project Tracking"
       ],
       "images": [
         "assets/images/inscenco_1.jpg",
@@ -285,13 +289,14 @@
         "منشور على Google Play وApp Store وMicrosoft Store"
       ],
       "tags": [
-        "Flutter",
-        "Dart",
+        "Role-Based Access",
         "Pusher",
-        "REST API"
+        "REST API",
+        "Approval Workflows",
+        "Task Scheduling"
       ],
       "images": [
-        "assets/images/desktop_eom.png",
+        "assets/images/desktop_eom.jpg",
         "assets/images/mobile-eom.jpeg"
       ],
       "framedScreens": true,
@@ -319,28 +324,28 @@
       "typeAr": "White Label • موبايل وويب",
       "platformEn": "Mobile • Web",
       "platformAr": "موبايل • ويب",
-      "descriptionEn": "Engineering office management ecosystem: a desktop app, its mobile counterpart (EOM) and a client portal.",
-      "descriptionAr": "منظومة لإدارة المكاتب الهندسية: تطبيق ديسكتوب ونسخته على الموبايل (EOM) وبوابة للعملاء.",
+      "descriptionEn": "White-label clinic platform for web and mobile. Patients browse services and book under each clinic’s own brand.",
+      "descriptionAr": "منصة White-label للعيادات على الويب والموبايل. كل عيادة ليها نسخة بهويتها، والمريض يتصفح الخدمات ويحجز موعده منها.",
       "highlightsEn": [
-        "Role-based workflows for 4 user roles across 5 engineering departments",
-        "Task assignment, scheduling and hierarchical review and approval flows",
-        "Real-time notifications with Pusher across mobile and desktop",
-        "Released on Google Play, App Store and Microsoft Store"
+        "Per-clinic branding: name, logo and colors",
+        "Service browsing and appointment booking",
+        "Arabic and English interface",
+        "One Flutter codebase for web and mobile"
       ],
       "highlightsAr": [
-        "مسارات عمل حسب الصلاحيات لـ 4 أدوار و5 أقسام هندسية",
-        "إسناد المهام والجدولة ومراجعات واعتمادات هرمية",
-        "إشعارات لحظية بـ Pusher بين الموبايل والديسكتوب",
-        "منشور على Google Play وApp Store وMicrosoft Store"
+        "هوية خاصة لكل عيادة: الاسم واللوجو والألوان",
+        "تصفح الخدمات وحجز المواعيد",
+        "واجهة بالعربي والإنجليزي",
+        "كود Flutter واحد للويب والموبايل"
       ],
       "tags": [
-        "Flutter",
-        "Dart",
-        "Pusher",
-        "REST API"
+        "Flutter Flavors",
+        "REST API",
+        "PostHog",
+        "CI/CD"
       ],
       "images": [
-        "assets/images/white-web.png"
+        "assets/images/white-web.jpg"
       ],
       "framedScreens": true,
       "gradient": [

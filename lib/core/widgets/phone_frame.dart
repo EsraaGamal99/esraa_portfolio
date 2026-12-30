@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:esraa_portfolio/core/theme/app_colors.dart';
 
 /// A phone-shaped frame around an app screenshot.
 class PhoneFrame extends StatelessWidget {
@@ -33,6 +34,24 @@ class PhoneFrame extends StatelessWidget {
             fit: BoxFit.cover,
             alignment: Alignment.topCenter,
             filterQuality: FilterQuality.medium,
+            // lit screen while the screenshot downloads, instead of a black phone
+            frameBuilder: (context, child, frame, wasSynchronouslyLoaded) {
+              if (wasSynchronouslyLoaded) return child;
+              return DecoratedBox(
+                decoration: const BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: [AppColor.softBlush, AppColor.softLavender],
+                  ),
+                ),
+                child: AnimatedOpacity(
+                  opacity: frame == null ? 0 : 1,
+                  duration: const Duration(milliseconds: 250),
+                  child: child,
+                ),
+              );
+            },
           ),
         ),
       ),

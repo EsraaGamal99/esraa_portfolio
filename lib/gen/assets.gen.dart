@@ -50,9 +50,9 @@ class $AssetsImagesGen {
   AssetGenImage get appIcon =>
       const AssetGenImage('assets/images/app_icon.png');
 
-  /// File path: assets/images/desktop_eom.png
+  /// File path: assets/images/desktop_eom.jpg
   AssetGenImage get desktopEom =>
-      const AssetGenImage('assets/images/desktop_eom.png');
+      const AssetGenImage('assets/images/desktop_eom.jpg');
 
   /// File path: assets/images/hope_1.jpg
   AssetGenImage get hope1 => const AssetGenImage('assets/images/hope_1.jpg');
@@ -100,9 +100,9 @@ class $AssetsImagesGen {
   /// File path: assets/images/souq_3.jpg
   AssetGenImage get souq3 => const AssetGenImage('assets/images/souq_3.jpg');
 
-  /// File path: assets/images/white-web.png
+  /// File path: assets/images/white-web.jpg
   AssetGenImage get whiteWeb =>
-      const AssetGenImage('assets/images/white-web.png');
+      const AssetGenImage('assets/images/white-web.jpg');
 
   /// List of all assets
   List<AssetGenImage> get values => [
