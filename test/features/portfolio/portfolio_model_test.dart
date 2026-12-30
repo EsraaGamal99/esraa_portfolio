@@ -9,12 +9,13 @@ void main() {
 
   setUpAll(() {
     final raw = File('assets/data/portfolio.json').readAsStringSync();
-    portfolio = PortfolioModel.fromJson(json.decode(raw) as Map<String, dynamic>);
+    portfolio =
+        PortfolioModel.fromJson(json.decode(raw) as Map<String, dynamic>);
   });
 
   group('portfolio.json parsing', () {
-    test('contains the 8 cards and 4 stats', () {
-      expect(portfolio.projects.length, 8);
+    test('contains the 7 projects and 4 stats', () {
+      expect(portfolio.projects.length, 7);
       expect(portfolio.stats.length, 4);
     });
 
@@ -30,10 +31,6 @@ void main() {
       final alfa = portfolio.projectById('alfacare')!;
       expect(alfa.title('en'), 'AlfaCare');
       expect(alfa.title('ar'), isNot(alfa.title('en')));
-    });
-
-    test('only the "more" card is of kind more', () {
-      expect(portfolio.projects.where((p) => p.isMore).length, 1);
     });
   });
 }
