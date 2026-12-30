@@ -65,7 +65,6 @@ All projects, skills, experience and stats live in `assets/data/portfolio.json`
 - **Add / replace screenshots:** drop images in `assets/images/` and list them in the project's `images` array.
   `framedScreens: true` puts raw app screens inside a phone frame; `false` shows store images as-is.
 - **ECMPP desktop:** no screenshots were provided, so a drawn desktop mock is shown while `images` is empty.
-- **Photo:** `assets/images/esraa_cutout.png` (transparent background).
 
 ## Notes
 

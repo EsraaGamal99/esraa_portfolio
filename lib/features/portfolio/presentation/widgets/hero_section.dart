@@ -10,6 +10,7 @@ import 'package:esraa_portfolio/core/widgets/app_buttons.dart';
 import 'package:esraa_portfolio/core/widgets/content_wrapper.dart';
 import 'package:esraa_portfolio/core/widgets/gradient_text.dart';
 import 'package:esraa_portfolio/core/widgets/leaf_painter.dart';
+import 'package:esraa_portfolio/core/widgets/phone_frame.dart';
 import 'package:esraa_portfolio/gen/assets.gen.dart';
 import '../../data/models/stat_model.dart';
 import 'portfolio_nav_bar.dart';
@@ -31,7 +32,7 @@ class HeroSection extends StatelessWidget {
       color: AppColor.heroDark,
       child: Stack(
         children: [
-          // soft purple glow behind the photo
+          // soft purple glow behind the app screens
           PositionedDirectional(
             end: wide ? -80 : -160,
             top: wide ? 40 : 360,
@@ -95,7 +96,7 @@ class HeroSection extends StatelessWidget {
               child: _textBlock(context),
             ),
           ),
-          Expanded(flex: 5, child: _PhotoArch(height: 590)),
+          Expanded(flex: 5, child: _AppsArch(height: 590)),
         ],
       ),
     );
@@ -110,7 +111,7 @@ class HeroSection extends StatelessWidget {
         const SizedBox(height: 28),
         Center(
             child:
-                _PhotoArch(height: Responsive.isMobile(context) ? 400 : 480)),
+                _AppsArch(height: Responsive.isMobile(context) ? 400 : 480)),
       ],
     );
   }
@@ -199,9 +200,10 @@ class HeroSection extends StatelessWidget {
       );
 }
 
-class _PhotoArch extends StatelessWidget {
+/// Three shipped apps standing in an arch, the front one overlapping the others.
+class _AppsArch extends StatelessWidget {
   final double height;
-  const _PhotoArch({required this.height});
+  const _AppsArch({required this.height});
 
   @override
   Widget build(BuildContext context) {
@@ -210,6 +212,13 @@ class _PhotoArch extends StatelessWidget {
       child: LayoutBuilder(
         builder: (context, c) {
           final archWidth = (height * 0.74).clamp(220.0, c.maxWidth).toDouble();
+          // the side phones step slightly outside the arch when there is room
+          final groupWidth =
+              (archWidth * 1.16).clamp(0.0, c.maxWidth).toDouble();
+          final sideWidth = groupWidth * 0.36;
+          final frontWidth = groupWidth * 0.45;
+          final base = height * 0.07;
+
           return Stack(
             alignment: Alignment.bottomCenter,
             children: [
@@ -224,10 +233,34 @@ class _PhotoArch extends StatelessWidget {
                       top: Radius.circular(archWidth / 2)),
                 ),
               ),
-              Assets.images.esraaCutout.image(
-                height: height,
-                fit: BoxFit.contain,
-                alignment: Alignment.bottomCenter,
+              ExcludeSemantics(
+                child: SizedBox(
+                  width: groupWidth,
+                  height: height,
+                  child: Stack(
+                    alignment: Alignment.bottomCenter,
+                    children: [
+                      PositionedDirectional(
+                        start: 0,
+                        bottom: base,
+                        child: PhoneFrame(
+                            asset: Assets.images.souq1.path, width: sideWidth),
+                      ),
+                      PositionedDirectional(
+                        end: 0,
+                        bottom: base,
+                        child: PhoneFrame(
+                            asset: Assets.images.hope1.path, width: sideWidth),
+                      ),
+                      Positioned(
+                        bottom: base,
+                        child: PhoneFrame(
+                            asset: Assets.images.alfacare1.path,
+                            width: frontWidth),
+                      ),
+                    ],
+                  ),
+                ),
               ),
             ],
           );

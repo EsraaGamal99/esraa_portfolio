@@ -54,10 +54,6 @@ class $AssetsImagesGen {
   AssetGenImage get desktopEom =>
       const AssetGenImage('assets/images/desktop_eom.png');
 
-  /// File path: assets/images/esraa_cutout.png
-  AssetGenImage get esraaCutout =>
-      const AssetGenImage('assets/images/esraa_cutout.png');
-
   /// File path: assets/images/hope_1.jpg
   AssetGenImage get hope1 => const AssetGenImage('assets/images/hope_1.jpg');
 
@@ -115,7 +111,6 @@ class $AssetsImagesGen {
         alfacare3,
         appIcon,
         desktopEom,
-        esraaCutout,
         hope1,
         hope2,
         hope3,
